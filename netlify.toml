@@ -1,0 +1,5 @@
+# Plain static site (HTML/CSS/JS) with no framework, package manager or
+# build step, so no build command is set. The site files live in the
+# stars-uz/ folder, which is published as-is.
+[build]
+  publish = "stars-uz"
